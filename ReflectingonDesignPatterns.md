@@ -2,7 +2,7 @@
 layout: essay
 title: "Reflecting on Design Patterns"
 date: 2026-12-03
-labels: [Model-View Architecture, ]
+labels: [Model-View Architecture, Composite Pattern, Design Patterns, Litt-Nebula]
 type: essay
 draft: false
 ---
@@ -14,7 +14,7 @@ ICS 314
 
 # Design Patterns
 
-<img src="/img/composite.png" alt="TypeScript Logo" width="240" />
+<img src="/img/composite.png" alt="TypeScript Logo" width="340" />
 
 ## Introduction
 
