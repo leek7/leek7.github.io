@@ -1,6 +1,6 @@
 ---
 layout: essay
-title: "Reflecting on Design Patterns"
+title: "The Structure of Modern Websites"
 date: 2026-12-03
 labels: [Model-View Architecture, Composite Pattern, Design Patterns, Litt-Nebula]
 type: essay
