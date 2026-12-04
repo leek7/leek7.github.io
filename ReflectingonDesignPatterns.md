@@ -14,15 +14,21 @@ ICS 314
 
 # Design Patterns
 
+<img src="/img/composite.png" alt="TypeScript Logo" width="240" />
+
 ## Introduction
 
 The intricacies of website development are fascinating. Everything from navigating menus to clicking buttons involves layers of functionality that users never get to see. Model-View Architecture is a part of design patterns that is seen and used everywhere. Design patterns are standardized ways of development. They provide developers with proven ways to organize code, making applications easier to build, understand, and maintain. Most modern websites rely on this design pattern to create an intuitive experience for both the users and developers. So what exactly is Model-View Architecture? It is the organization of how data receives, updates, and adds, being separated from the displayed information and user interaction. In other words, users interact and use the website and that data is sent to the database systems. 
 
 ## Model-View Architecture in LittNebula
 
+<img src="/img/mv.png" alt="TypeScript Logo" width="240" />
+
 A current project I am working on is a perfect example of how this can be useful in development. It is called Litt-Nebula and is a word cloud application that allows users to analyze and visualize text. Every button, page, and part of our application’s user interface is built using React and the Next.JS framework. Whenever a user creates a word cloud, Prisma, which is our database interface, sends that information to PostgreSQL to be stored. This separation of tasks allows developers to be flexible when developing. Being able to work on how our word cloud pulls data to display it properly separately is an invaluable aspect of Model-View Architecture. 
 
 ## Composite Pattern in LittNebula
+
+<img src="/img/analyzer.png" alt="TypeScript Logo" width="240" />
 
 Zooming out, our project is developed using a composite pattern design. Smaller components are used together to create larger structures. Using React, we organized our application into several pages, each with its own set of features. Our word cloud analyzer page displays the word clouds, a merged word cloud, a chart further analyzing the merged word cloud, and descriptions. These individual components allow for a complete and function analyzer page. 
 
