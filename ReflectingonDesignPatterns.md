@@ -2,7 +2,7 @@
 layout: essay
 title: "Reflecting on Design Patterns"
 date: 2026-12-03
-labels: []
+labels: [Model-View Architecture, ]
 type: essay
 draft: false
 ---
