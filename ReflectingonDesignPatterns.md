@@ -14,7 +14,7 @@ ICS 314
 
 # Design Patterns
 
-<img src="/img/composite.png" alt="TypeScript Logo" width="340" />
+<img src="/img/composite.png" alt="TypeScript Logo" width="400" />
 
 ## Introduction
 
