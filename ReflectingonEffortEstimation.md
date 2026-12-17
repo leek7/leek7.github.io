@@ -7,7 +7,7 @@ published: true
 labels:
   - LittNebula
   - Effort Estimation
-  Issue Driven Project Management
+  - Issue Driven Project Management
 ---
 Kevin Lee
 
