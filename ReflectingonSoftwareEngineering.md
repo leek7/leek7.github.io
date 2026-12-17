@@ -26,7 +26,7 @@ Splitting up a project into smaller individual tasks with their own goal to help
 
 ## How IDPM relates to Human Behavior
 
-<img src="/img/restaurant.png" alt="TypeScript Logo" width="600" height="300" />
+<img src="/img/restaurant.png" alt="TypeScript Logo" width="400" height="300" />
 
 The previous concept of Issue Driven Project Management is not a new idea that was created due to technology. Humans since the dawn of civilization have been practicing it. This concept fundamentally is how we operate in groups. From hunting and gathering for food to opening and operating a restaurant, people tend to divvy up a main goal into separate tasks that all work together. Humans usually assign and work on responsibilities, and when a problem arises, address it. We like to communicate and coordinate to finish an overarching goal. This natural way of doing things is the core of IDPM and has existed forever. 
 
