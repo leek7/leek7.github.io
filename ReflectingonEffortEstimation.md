@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "The Human Side of Software Engineering"
+title: "The Value of Effort Estimation"
 date: 2026-12-16
 published: true
 labels:
