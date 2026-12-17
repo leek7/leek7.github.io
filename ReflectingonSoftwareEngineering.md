@@ -18,7 +18,7 @@ ICS 314
 
 ## Introduction
 
-<img src="/img/people.png" alt="TypeScript Logo" width="400" height="200" />
+<img src="/img/people2.png" alt="TypeScript Logo" width="400" height="200" />
 
 Oftentimes, software development and engineering puts emphasis on the technological aspects while overlooking the importance of how humans naturally work together. Successful software development relies on more than just the newest up to date technology and tools. Issue Driven Project Management is a style of the concept of Agile Project Management that details how projects can be broken down to smaller issues or goals. This concept along with Ethics in Software Engineering, which is the set of moral principles, including security, privacy, reliability, and accountability, both aid in accomplishing successful software development. These concepts are fundamental to software development and they are rooted in basic human behavior. Agile project management formalizes the natural ways people have collaborated to accomplish goals, while ethics in software engineering addresses our moral responsibilities. 
 
