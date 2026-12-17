@@ -38,6 +38,8 @@ Through our use of Effort Estimation and tracking throughout the development of 
 
 ## Future Usage of Effort Estimation
 
+<img src="/img/ai.png" alt="TypeScript Logo" width="400" height="200" />
+
 Although this project has been completed by now, further improvements and changes can still be made. We did not get to implement all our planned enhancement features on our website. However, this is something that every software developer faces and will always face. The challenge of knowing when to end to create a viable project and knowing what enhancements would be invaluable is tricky. 
 
 I will likely use Effort Estimation on future projects as well. What may seem tedious at the moment, is actually helpful to look back on. Time estimations and time spent can be a valuable tool. On subsequent projects, I would try to more accurately log this data. Using AI to provide an estimate would likely be more precise. Also, using a developer tool to track time spent coding would also have higher precision. With both of those and keeping track of your non-coding time, Effort Estimation could be used even more effectively to help develop a project. 
