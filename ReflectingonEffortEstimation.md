@@ -16,13 +16,19 @@ ICS 314
 
 ## LittNebula & Effort Estimation
 
+<img src="/img/litt.png" alt="TypeScript Logo" width="800" height="200" />
+
 “Litt,” shorthand for littera, meaning Literature, and “Nebula,” meaning cloud, are both derived from ancient Latin, one of the origins of some of the most widely spoken languages in the world. Combined, make up the name of my project LittNebula. My partner, Au Quang, and I have both collaborated to create a word cloud web app which allows users to create, analyze, organize, and share word clouds from text data. Our web app lets users analyze text through graphs, word webs, and charts. Throughout this project we have used Effort Estimation and tracking to accurately log how much time was spent and the quality of time spent throughout three major milestones. 
 
 ## Estimating &Tracking Time Spent 
 
+<img src="/img/effort.png" alt="TypeScript Logo" width="400" height="200" />
+
 My personal contribution to this project was mostly done in blocks where I would designate times for coding. We used Issue Driven Project Management to organize the project into individual issues. For each of the three milestones, individual tasks were created that focused on a specific feature, error fixing, style changing, or feature improvement. So when an issue was created and distributed to either my partner or I, an estimate of the time to complete the issue was made. Time spent coding and time spent non-coding were estimated before and tracked after the issue was completed. Pre-coding and pre-non coding estimations were also aided by looking at previous finished time estimations. All estimations were done with best guess give or take a few minutes from start time to finish time. Some were done retroactively. I would mentally log the time starting each block of coding and when I finished, therefore effort tracking wasn’t exactly accurate. 
 
 ## How Effort Estimation 
+
+<img src="/img/effort2.png" alt="TypeScript Logo" width="400" height="200" />
 
 Overall, both Issue Driven Project Management and Effort Estimation proved quite useful in developing LittNebula. Estimates were most of the time inaccurate, however they established a time basis for completion. Longer estimates meant further planning and communicating with my partner while shorter estimates just needed a brief planning stage. My partner and I would create our issues and distribute and discuss our tasks ahead of each milestone. Tracking actual effort also helped in completing issues by allowing us to see how long previous issues took and using that to guide creating new issues. 
 
