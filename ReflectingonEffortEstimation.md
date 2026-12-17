@@ -16,7 +16,7 @@ ICS 314
 
 ## LittNebula & Effort Estimation
 
-<img src="/img/litt.png" alt="TypeScript Logo" width="800" height="200" />
+<img src="/img/litt.png" alt="TypeScript Logo" width="500" height="200" />
 
 “Litt,” shorthand for littera, meaning Literature, and “Nebula,” meaning cloud, are both derived from ancient Latin, one of the origins of some of the most widely spoken languages in the world. Combined, make up the name of my project LittNebula. My partner, Au Quang, and I have both collaborated to create a word cloud web app which allows users to create, analyze, organize, and share word clouds from text data. Our web app lets users analyze text through graphs, word webs, and charts. Throughout this project we have used Effort Estimation and tracking to accurately log how much time was spent and the quality of time spent throughout three major milestones. 
 
