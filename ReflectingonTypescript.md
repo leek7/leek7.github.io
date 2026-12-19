@@ -4,7 +4,7 @@ title: "Reflecting on Typescript"
 date: 2026-09-16
 labels: [Typescript, AI]
 type: essay
-draft: false
+draft: true
 ---
 Kevin Lee
 
