@@ -21,7 +21,7 @@
   "skills": [
     {
       "name": "Toolsets/OS",
-      "keywords": [ "MacOS", "WindowsOS", "Git/GitHub" ]
+      "keywords": [ "MacOS", "WindowsOS", "Git/GitHub", "Vercel", "VS Code" ]
     }
   ],
   "education": [
