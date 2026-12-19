@@ -7,10 +7,24 @@
     "phone": "",
     "website": "leek7.github.io",
     "summary": "I am studying for a B.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaii. I expect to graduate in Spring, 2027.",
-    "location": { "address": "", "postalCode": "", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Honolulu",
+      "countryCode": "USA",
+      "region": "Hawaii"
+    },
     "profiles": [
-      { "network": "github", "username": "leek7", "url": "leek7.github.io" },
-      { "network": "linkedin", "username": "Kevin Lee", "url": "https://www.linkedin.com/in/kevin-lee-b2b220381/" }
+      {
+        "network": "github",
+        "username": "leek7",
+        "url": "leek7.github.io"
+      },
+      {
+        "network": "linkedin",
+        "username": "Kevin Lee",
+        "url": "https://www.linkedin.com/in/kevin-lee-b2b220381/"
+      }
     ]
   },
   "interests": [
@@ -20,8 +34,50 @@
   ],
   "skills": [
     {
+      "name": "Programming Languages",
+      "keywords": [
+        "C",
+        "C++",
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS"
+      ]
+    },
+    {
+      "name": "Frameworks/Libraries",
+      "keywords": [
+        "React",
+        "Next.js",
+        "Bootstrap",
+        "Prisma"
+      ]
+    },
+    {
+      "name": "Development Tools",
+      "keywords": [
+        "Node.js",
+        "npm",
+        "VS Code",
+        "Jest",
+        "ESLint"
+      ]
+    },
+    {
+      "name": "Databases",
+      "keywords": [
+        "PostgreSQL"
+      ]
+    },
+    {
       "name": "Toolsets/OS",
-      "keywords": [ "MacOS", "WindowsOS", "Git/GitHub", "Vercel", "VS Code" ]
+      "keywords": [
+        "MacOS",
+        "WindowsOS",
+        "Git/GitHub",
+        "GitHub Pages",
+        "Vercel"
+      ]
     }
   ],
   "education": [
@@ -31,9 +87,24 @@
       "studyType": "B.S.",
       "startDate": "2023-08-21",
       "endDate": "2027-05-15",
-      "courses": [
-      ]
+      "courses": []
     }
   ],
-
+  "work": [
+    {
+      "name": "Tsurutontan",
+      "position": "Restaurant Employee",
+      "location": "Honolulu, Hawaii",
+      "startDate": "2026-08",
+      "summary": ""
+    },
+    {
+      "name": "University of Hawaii at Manoa - Study Abroad Center",
+      "position": "Student Assistant",
+      "location": "Honolulu, Hawaii",
+      "startDate": "2023-08",
+      "endDate": "2026-08",
+      "summary": ""
+    }
+  ]
 }
