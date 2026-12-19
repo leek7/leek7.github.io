@@ -4,8 +4,7 @@ title: "Is it Smart?"
 date: 2026-09-16
 labels: [Stack Overflow, Smart Questions]
 type: essay
-draft: false
-published: true
+draft: true
 ---
 Kevin Lee
 
