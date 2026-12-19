@@ -16,10 +16,10 @@ layout: home
       <div class="col">
         {% capture url %}{{ site.data.bio.basics.website }}{% endcapture %}
         {% capture label %}{{ site.data.bio.basics.website | remove: "http://" | remove: "https://" }}{% endcapture %}
-        <p class="mb-1">{% include about/social.html url=url name='house' label=label %} </p>
+        <p class="mb-1">{% include about/social.html url=url name='house' label=label %}</p>
 
-        {% capture url %}mailto:{{ site.data.bio.basics.email }}{% endcapture %}
-        {% capture label %}{{ site.data.bio.basics.email }}{% endcapture %}
+        {% capture url %}mailto:{{ site.data.bio.basics.email | remove: "mailto:" }}{% endcapture %}
+        {% capture label %}{{ site.data.bio.basics.email | remove: "mailto:" }}{% endcapture %}
         <p class="mb-1">{% include about/social.html url=url name='envelope' label=label %}</p>
 
         {% for profile in site.data.bio.basics.profiles %}
@@ -44,7 +44,6 @@ layout: home
         <p class="m-0">
           {% for entry in site.data.bio.interests %}
           {{ entry.name }}
-          <!-- Unfortunately the following must all be on a single line so that there are no spaces before the commas. -->
           {% if entry.keywords and entry.keywords.size > 0 %}({% for keyword in entry.keywords %}{{ keyword }}{% if forloop.last != true %},{% endif %}{% endfor %}){% endif %}{% if forloop.last != true %}, {% endif %}
           {% endfor %}
         </p>
@@ -60,9 +59,9 @@ layout: home
         {% for entry in site.data.bio.skills %}
           <p class="m-0">
             <b>{{ entry.name }}:</b>
-              {% for keyword in entry.keywords %}
-                {{ keyword }}{% if forloop.last != true %}, {% endif %}
-              {% endfor %}
+            {% for keyword in entry.keywords %}
+              {{ keyword }}{% if forloop.last != true %}, {% endif %}
+            {% endfor %}
           </p>
         {% endfor %}
       </div>
@@ -88,24 +87,24 @@ layout: home
                 </ul>
               {% endif %}
             </div>
-          <div class="col-3">
-            <p class="m-0 text-end">
-              {% if entry.startDate %}
-                {{ entry.startDate | slice: 0,4 }}
-              {% endif %}
-              {% if entry.startDate and entry.startDate != '' and entry.endDate and entry.endDate != '' %}
-              -
-              {% endif %}
-              {% if entry.endDate %}
-                {% if entry.endDate != "Present" %}
-                  {{ entry.endDate | slice: 0,4 }}
-                {% else %}
-                  {{ entry.endDate }}
+            <div class="col-3">
+              <p class="m-0 text-end">
+                {% if entry.startDate %}
+                  {{ entry.startDate | slice: 0,4 }}
                 {% endif %}
-              {% endif %}
-            </p>
+                {% if entry.startDate and entry.startDate != '' and entry.endDate and entry.endDate != '' %}
+                  -
+                {% endif %}
+                {% if entry.endDate %}
+                  {% if entry.endDate != "Present" %}
+                    {{ entry.endDate | slice: 0,4 }}
+                  {% else %}
+                    {{ entry.endDate }}
+                  {% endif %}
+                {% endif %}
+              </p>
+            </div>
           </div>
-        </div>
         {% endfor %}
       </div>
     </div>
@@ -120,9 +119,13 @@ layout: home
         {% for entry in site.data.bio.work %}
           <div class="row mb-3">
             <div class="col-9">
-              <p class="mb-0"><b>{{ entry.position }}, {{ entry.company }}</b></p>
-              <p class="mb-0"><a href="{{ entry.website }}">{{ entry.website | remove: "http://" | remove: "https://" }}</a></p>
-              <p class="mb-0">{{ entry.summary }}</p>
+              <p class="mb-0"><b>{{ entry.position }}, {{ entry.name }}</b></p>
+              {% if entry.location %}
+                <p class="mb-0">{{ entry.location }}</p>
+              {% endif %}
+              {% if entry.summary %}
+                <p class="mb-0">{{ entry.summary }}</p>
+              {% endif %}
               {% if entry.highlights %}
                 <ul>
                   {% for highlight in entry.highlights %}
@@ -136,16 +139,18 @@ layout: home
                 {% if entry.startDate %}
                   {{ entry.startDate | slice: 0,4 }}
                 {% endif %}
-                {% if entry.startDate and entry.startDate != '' and entry.endDate and entry.endDate != '' %}
-                -
+                {% if entry.startDate and entry.startDate != '' %}
+                  -
                 {% endif %}
                 {% if entry.endDate %}
-                {% if entry.endDate != "Present" %}
-                  {{ entry.endDate | slice: 0,4 }}
+                  {% if entry.endDate != "Present" %}
+                    {{ entry.endDate | slice: 0,4 }}
+                  {% else %}
+                    {{ entry.endDate }}
+                  {% endif %}
                 {% else %}
-                  {{ entry.endDate }}
+                  Present
                 {% endif %}
-              {% endif %}
               </p>
             </div>
           </div>
@@ -180,7 +185,7 @@ layout: home
                   {{ entry.startDate | slice: 0,4 }}
                 {% endif %}
                 {% if entry.startDate and entry.startDate != '' and entry.endDate and entry.endDate != '' %}
-                -
+                  -
                 {% endif %}
                 {% if entry.endDate %}
                   {% if entry.endDate != "Present" %}
@@ -214,7 +219,7 @@ layout: home
           </div>
           <div class="col-3">
             <p class="m-0 text-end">
-              {{ entry.date}}
+              {{ entry.date }}
             </p>
           </div>
         </div>
@@ -241,5 +246,6 @@ layout: home
       </div>
     </div>
     {% endif %}
+
   </div>
 </div>
