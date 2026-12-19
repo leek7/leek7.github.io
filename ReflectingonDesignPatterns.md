@@ -36,5 +36,6 @@ Zooming out, our project is developed using a composite pattern design. Smaller 
 
 Ultimately, design patterns play an important role in making software development more organized and manageable. Model-View Architecture helps separate how information is stored and processed from how it is displayed, while the Composite Pattern allows smaller components to work together to create larger features. Both approaches make it easier for developers to maintain, modify, and expand an application as it grows. In a project like LittNebula, where many different features must work together, having an organized structure is essential. Components like our ward cloud card were extremely beneficial in development. Utilizing design patterns to develop software can enhance both the user and developer experience. Although users may only see the finished website, the design patterns behind it help make everything function smoothly.
 
+## Brief on AI Usage
 
-
+To create this essay, I used generative AI to help me formulate ideas and topics. AI was helpful in explaining concepts in further detail as well. I did not find it helpful to write out the essay itself as my writing usually conflicts with generative AI.
