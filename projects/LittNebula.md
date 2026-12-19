@@ -6,7 +6,7 @@ labels: [Final Project, LittNebula, Collaboration]
 type: project
 draft: false
 summary: "Organized a 4-day trip through Southern California for five friends, managing activities, transportation, and housing."
-image: "img/litt.png width="200"
+image: "img/littlogo.png"
 ---
 
 ## Overview
